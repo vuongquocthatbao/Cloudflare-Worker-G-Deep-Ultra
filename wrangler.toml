@@ -2,3 +2,4 @@ main = "cloudflare-worker-ultra.js"
 compatibility_date = "2026-12-01"
 [triggers]
 crons = ["*/10 * * * *"]
+# trigger first cloudflare build
